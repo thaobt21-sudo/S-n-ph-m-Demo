@@ -1,0 +1,6 @@
+{
+  "name": "Quản Lý Chi Tiêu Cá Nhân",
+  "description": "Ứng dụng quản lý tài chính cá nhân thông minh với theo dõi thu chi, ngân sách, biểu đồ phân tích và trợ lý AI Gemini quét hóa đơn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
